@@ -5,7 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.platagro.mobile.dev",
       "sha256_cert_fingerprints": [
-        "AF:E1:16:EC:61:15:DA:AE:FD:30:EF:EB:7A:E3:26:5B:98:E0:05:B1:49:84:44:E3:FC:CB:C2:32:DE:ED:A1:CF"
+        "AF:E1:16:EC:61:15:DA:AE:FD:30:EF:EB:7A:E3:26:5B:98:E0:05:B1:49:84:44:E3:FC:CB:C2:32:DE:ED:A1:CF",
+        "4D:55:64:81:1F:82:C7:A8:DE:66:06:CF:EB:F3:38:70:8C:11:F0:98:63:F9:95:07:E5:39:8A:3A:9C:C7:90:44"
       ]
     }
   }
